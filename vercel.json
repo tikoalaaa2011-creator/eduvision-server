@@ -1,8 +1,8 @@
 {
   "version": 2,
   "rewrites": [
-    { "source": "/chat", "destination": "/api/chat" },
-    { "source": "/analyze-text", "destination": "/api/analyze-text" },
-    { "source": "/", "destination": "/api/index" }
+    { "source": "/chat", "destination": "/chat" },
+    { "source": "/analyze-text", "destination": "/analyze-text" },
+    { "source": "/", "destination": "/index" }
   ]
 }
