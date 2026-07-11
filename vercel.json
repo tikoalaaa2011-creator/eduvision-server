@@ -1,5 +1,10 @@
 {
   "version": 2,
+  "functions": {
+    "chat.js": { "memory": 512 },
+    "analyze-text.js": { "memory": 512 },
+    "index.js": { "memory": 512 }
+  },
   "rewrites": [
     { "source": "/chat", "destination": "/chat" },
     { "source": "/analyze-text", "destination": "/analyze-text" },
